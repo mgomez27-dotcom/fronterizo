@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#102536" />
+    <meta
+      name="description"
+      content="Fronterizo is a static mock web app inspired by the provided mobile screens."
+    />
+    <title>Fronterizo</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="aurora aurora-left"></div>
+    <div class="aurora aurora-right"></div>
+
+    <main class="app-shell">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">GitHub Pages mock app</p>
+          <h1>Fronterizo</h1>
+          <p class="lede">
+            A mobile-first prototype inspired by the provided app screens: login,
+            settings, route tracking, alert dispatch, and confirmation.
+          </p>
+
+          <div class="hero-actions">
+            <button class="primary-button" data-screen="login">Open prototype</button>
+            <a class="secondary-button" href="#screens">View screens</a>
+          </div>
+
+          <dl class="stats">
+            <div>
+              <dt>States</dt>
+              <dd>6</dd>
+            </div>
+            <div>
+              <dt>Layout</dt>
+              <dd>Responsive</dd>
+            </div>
+            <div>
+              <dt>Deploy</dt>
+              <dd>Static</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="phone-stage" aria-label="Fronterizo preview">
+          <div class="phone-shadow"></div>
+          <div class="phone-frame">
+            <div class="screen chrome" id="screen-shell">
+              <div class="status-bar">
+                <span>9:41</span>
+                <span class="status-icons">◔ ︙ ◖</span>
+              </div>
+              <div class="screen-content" id="screen-content"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="screen-picker" id="screens" aria-label="Screen selector">
+        <button class="screen-tab is-active" data-screen="login">Login</button>
+        <button class="screen-tab" data-screen="settings">Settings</button>
+        <button class="screen-tab" data-screen="route">Route</button>
+        <button class="screen-tab" data-screen="delay">Delay alert</button>
+        <button class="screen-tab" data-screen="sent">Sent</button>
+        <button class="screen-tab" data-screen="success">Success</button>
+      </section>
+
+      <section class="showcase-grid">
+        <article class="detail-card">
+          <h2>Designed for the mobile frame</h2>
+          <p>
+            The mockup keeps the dark teal palette, bright green accents, rounded
+            surfaces, and soft glow that make the reference screens feel cohesive.
+          </p>
+        </article>
+        <article class="detail-card">
+          <h2>Easy to host on GitHub Pages</h2>
+          <p>
+            No build pipeline is required. Upload the static files to a repository,
+            turn on Pages from the root, and the prototype is live.
+          </p>
+        </article>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
